@@ -38,7 +38,7 @@ namespace SocialMedia.Infrastructure.Repositories
             _commentRespository ?? new CommentRepository(_context, _dapper);
         public IReportesRepository ReportesRepository =>
             _reportesRepository ?? new ReportesRepository( _dapper);
-        public IRankingUsuario RankingUsuario =>
+        public IRankingUsuario RankingUsuarioRepository =>
             _rankingUsuario ?? new RankingUsuarioRepository(_dapper);
         public void Dispose()
         {
